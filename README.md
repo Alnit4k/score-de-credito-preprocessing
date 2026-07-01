@@ -1,4 +1,4 @@
-# 🏦 Credit Score — Pré-processamento de Dados
+#  Credit Score — Pré-processamento de Dados
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-2.x-150458?logo=pandas&logoColor=white)
@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Sobre o Projeto
+##  Sobre o Projeto
 
 Primeira etapa de um projeto completo de **Credit Score**, focada no pré-processamento e análise exploratória de dados financeiros e demográficos de clientes bancários.
 
@@ -18,7 +18,7 @@ Este projeto é parte do **Módulo 17 – Pré-Modelagem** do curso de Ciência 
 
 ---
 
-## 🎯 Objetivos
+##  Objetivos
 
 - Verificar e corrigir tipos de dados (conversão de `Income` e `Age`)
 - Tratar valores nulos com estratégia justificada (média para `Age` — 30% ausente)
@@ -29,7 +29,7 @@ Este projeto é parte do **Módulo 17 – Pré-Modelagem** do curso de Ciência 
 
 ---
 
-## 📂 Estrutura do Repositório
+##  Estrutura do Repositório
 
 ```
 credit-score-preprocessing/
@@ -40,7 +40,7 @@ credit-score-preprocessing/
 
 ---
 
-## 🔍 Dataset
+##  Dataset
 
 | Campo               | Descrição                                    |
 |---------------------|----------------------------------------------|
@@ -55,7 +55,7 @@ credit-score-preprocessing/
 
 ---
 
-## 🔬 Etapas de Processamento
+##  Etapas de Processamento
 
 ### 1. Tipagem e Limpeza
 - `Income` convertido de string (com separadores BR) para `float`
@@ -80,7 +80,7 @@ Classes desbalanceadas foram corrigidas com oversampling sintético para evitar 
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 | Biblioteca           | Uso                                      |
 |----------------------|------------------------------------------|
@@ -92,7 +92,7 @@ Classes desbalanceadas foram corrigidas com oversampling sintético para evitar 
 
 ---
 
-## ▶️ Como Executar
+##  Como Executar
 
 ```bash
 git clone https://github.com/Alnit4k/credit-score-preprocessing.git
